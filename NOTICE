@@ -1,0 +1,26 @@
+Copyright Skeld LLC.
+
+artifact-page-kit is under the Mozilla Public License 2.0. The full text is in LICENSE.
+
+Files that go into a page as they are (web/assets.js, web/sun.js, web/printcopy.js) carry no license notice of their own.
+Neither do the JSON files, the example's HTML and pictures, and the documents. LICENSE covers them.
+
+Other people's work in this package stays under its own terms:
+
+- fonts/fonts.css holds Jost (400 to 700) and Playfair Display (500 and 600, roman and italic), under the SIL Open Font
+  License 1.1. The fonts' own copyright lines and the full license are in docs/licenses/OFL-1.1.txt. The copyright lines
+  are also at the top of fonts/fonts.css and go wherever that file goes: the license asks for them in every copy, so leave
+  that comment in place in a built page.
+  The 16 font files inside it are the woff2 files of the npm packages @fontsource/jost 5.3.1 and
+  @fontsource/playfair-display 5.3.1, byte for byte, written as base64. Fontsource takes them from Google Fonts. They are
+  web subsets: each holds the Latin or the Latin Extended part of its font.
+  "Playfair Display" is a Reserved Font Name. A changed version of that font may not use the name without the written
+  permission of its copyright holders. Jost reserves no name.
+- data/tzdata/zone.tab and data/tzdata/backward are unchanged files of the IANA time zone database
+  (https://www.iana.org/time-zones), version 2026f. They are in the public domain, as each says at its top. The table of
+  places in web/sun.js is made from them and from data/sun_cities.json.
+- The formulas in web/sun.js are the approximation of the sun's position that NOAA, an agency of the US government, has
+  published as "General Solar Position Calculations". They are in the public domain.
+
+Made for this package: data/sun_cities.json (city centers, rounded to a hundredth of a degree) and the three pictures in
+example/assets.

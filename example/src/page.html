@@ -1,0 +1,25 @@
+<main>
+  <header>
+    <p class="place">Fell Hut, 1,180 m</p>
+    <h1><img data-a="compass-mark" alt="" width="40" height="40">The hut book</h1>
+    <p id="sun-words" aria-live="polite"></p>
+  </header>
+  <div class="view" aria-hidden="true"><div class="hills"></div></div>
+  <section>
+    <h2>The sun today</h2>
+    <canvas id="arc" width="1200" height="300">The sun's height over the day</canvas>
+  </section>
+  <section>
+    <h2>Before you leave</h2>
+    <ul class="jobs">
+      <li><label><input type="checkbox"> Close the shutters</label></li>
+      <li><label><input type="checkbox"> Put out the stove</label></li>
+      <li><label><input type="checkbox"> Fill the water can</label></li>
+    </ul>
+    <p><label for="leaving">Next stop</label>
+      <select id="leaving"><option>Down to the valley</option><option>Over the pass</option><option>Staying another night</option></select></p>
+    <p><label for="note">A note for the next guest</label><textarea id="note" rows="3"></textarea></p>
+  </section>
+  <details><summary>How the stove works</summary><p>Open the vent a finger's width, light the kindling at the back, and close the door once it catches.</p></details>
+  <p class="tools"><button id="print" type="button" hidden>Save a copy to print</button> <span id="print-said" role="status"></span></p>
+</main>

@@ -1,0 +1,24 @@
+{
+ "jost-playfair": {
+  "note": "Jost 400 to 700, and Playfair Display 500 and 600 in roman and italic. fonts/fonts.css is this set.",
+  "fonts": [
+   {"family": "Jost", "package": "@fontsource/jost",
+    "copyright": "Copyright 2020 The Jost Project Authors (https://github.com/indestructible-type/Jost)",
+    "faces": [["normal", 400], ["normal", 500], ["normal", 600], ["normal", 700]]},
+   {"family": "Playfair Display", "package": "@fontsource/playfair-display",
+    "copyright": "Copyright 2017 The Playfair Display Project Authors (https://github.com/clauseggers/Playfair-Display), with Reserved Font Name \"Playfair Display\"",
+    "faces": [["normal", 500], ["normal", 600], ["italic", 500], ["italic", 600]]}
+  ]
+ },
+ "franklin-newsreader": {
+  "note": "Libre Franklin and Newsreader, variable: any weight in the ranges, and Newsreader follows the text size.",
+  "fonts": [
+   {"family": "Libre Franklin", "package": "@fontsource-variable/libre-franklin", "axis": "wght",
+    "copyright": "Copyright 2020 The Libre Franklin Project Authors (https://github.com/googlefonts/Libre-Franklin)",
+    "faces": [["normal", "400 700"], ["italic", "400 600"]]},
+   {"family": "Newsreader", "package": "@fontsource-variable/newsreader", "axis": "opsz",
+    "copyright": "Copyright 2020 The Newsreader Project Authors (http://github.com/productiontype/Newsreader)",
+    "faces": [["normal", "300 700"], ["italic", "300 600"]]}
+  ]
+ }
+}

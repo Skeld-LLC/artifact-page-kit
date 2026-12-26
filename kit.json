@@ -1,0 +1,24 @@
+{
+ "name": "artifact-page-kit",
+ "version": "0.3.1",
+ "repo": "Skeld-LLC/artifact-page-kit",
+ "files": [
+  "CHANGELOG.md",
+  "LICENSE",
+  "NOTICE",
+  "README.md",
+  "docs/DESIGN.md",
+  "docs/FIELD_NOTES.md",
+  "docs/licenses/OFL-1.1.txt",
+  "fonts/fonts.css",
+  "fonts/sets.json",
+  "python/artplace.py",
+  "python/fontfaces.py",
+  "python/packart.py",
+  "python/pagekit.py",
+  "python/pin.py",
+  "web/assets.js",
+  "web/printcopy.js",
+  "web/sun.js"
+ ]
+}
